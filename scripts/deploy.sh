@@ -12,4 +12,7 @@ cp -R assets modules presentation dist/
 rm -f dist/presentation/.gitignore
 rm -f dist/assets/illustrations/sprig-*.png
 find dist -name .DS_Store -delete
+# wrangler OAuth no longer works here: use the API token from Keychain (claude-cloudflare, needs Account > Cloudflare Pages: Edit)
+export CLOUDFLARE_ACCOUNT_ID="${CLOUDFLARE_ACCOUNT_ID:-ced23afdf7ed19fad632c8efed59bb6f}"
+export CLOUDFLARE_API_TOKEN="${CLOUDFLARE_API_TOKEN:-$(security find-generic-password -s claude-cloudflare -w)}"
 npx --yes wrangler@4 pages deploy dist --project-name siorbaty-mozhna --branch main --commit-dirty=true
