@@ -47,8 +47,7 @@ body{padding-bottom:88px}
 
 .paths{display:grid;gap:16px;margin-top:32px}
 .path{display:grid;gap:12px;grid-template-rows:auto auto 1fr auto;padding:26px 22px;background:var(--paper);border:1px solid var(--line);border-radius:4px}
-.path .btn{margin-top:8px}
-.alt{display:grid;gap:12px;justify-items:start;margin-top:28px;color:var(--muted)}
+.path .acts{display:grid;gap:10px;margin-top:8px}
 .path .num{font-size:2rem;line-height:1}
 .path h3{font-size:1.9rem;line-height:1.05}
 .path p{color:var(--muted)}
@@ -90,7 +89,6 @@ body{padding-bottom:88px}
   .l-hero h1{font-size:clamp(3rem,6vw,5.6rem)}
   .l-hero>.ornament{width:min(68vw,760px);left:-14%}
   .choose{padding-block:40px 80px}
-  .alt{grid-auto-flow:column;align-items:center;gap:20px}
   .about{grid-template-columns:.75fr 1.25fr;align-items:center;justify-items:stretch;gap:64px}
   .l-sec{padding-block:96px}
 }
@@ -112,25 +110,6 @@ body{padding-bottom:88px}
     <p class="lead" data-i="lead"></p>
   </section>
 
-  <section class="choose" id="paths" aria-labelledby="chooseH">
-    <h2 id="chooseH" data-i="chooseH"></h2>
-    <p class="sub" data-i="chooseSub"></p>
-    <div class="paths">
-      <div class="path">
-        <span class="num">01</span><h3 data-i="p1h"></h3><p data-i="p1p"></p>
-        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeD3YuajbrWwmxR_AbNufU_cUKVwXENcsm_gTgaXuFw8YCRDg/viewform?usp=header" target="_blank" rel="noopener"><span data-i="p1b"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a>
-      </div>
-      <div class="path">
-        <span class="num">02</span><h3 data-i="p2h"></h3><p data-i="p2p"></p>
-        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfuKFOOnskHbo7PoMlyhkz36Fwa1I7KeMKRGz3pBxEyLxf9wg/viewform?usp=header" target="_blank" rel="noopener"><span data-i="p2b"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a>
-      </div>
-    </div>
-    <div class="alt">
-      <p data-i="altP"></p>
-      <a class="btn ghost" href="https://ig.me/m/siorbaty.mozhna?ref=w64128092" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z"/></svg><span data-i="video"></span></a>
-    </div>
-  </section>
-
   <section class="l-sec about">
     <figure class="photo">
       <img src="assets/landing/valentyna.webp" width="720" height="1280" alt="" data-i-alt="photoAlt" loading="lazy">
@@ -145,6 +124,27 @@ body{padding-bottom:88px}
         <div><span class="num">15</span><p data-i="s2"></p></div>
         <div><span class="num">½&#8239;M</span><p data-i="s3"></p></div>
         <div><span class="num">3</span><p data-i="s4"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="choose" id="paths" aria-labelledby="chooseH">
+    <h2 id="chooseH" data-i="chooseH"></h2>
+    <p class="sub" data-i="chooseSub"></p>
+    <div class="paths">
+      <div class="path">
+        <span class="num">01</span><h3 data-i="p1h"></h3><p data-i="p1p"></p>
+        <div class="acts">
+          <a class="btn" href="https://ig.me/m/siorbaty.mozhna?ref=w64128092" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z"/></svg><span data-i="vidShort"></span></a>
+          <a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSeD3YuajbrWwmxR_AbNufU_cUKVwXENcsm_gTgaXuFw8YCRDg/viewform?usp=header" target="_blank" rel="noopener"><span data-i="form"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a>
+        </div>
+      </div>
+      <div class="path">
+        <span class="num">02</span><h3 data-i="p2h"></h3><p data-i="p2p"></p>
+        <div class="acts">
+          <a class="btn" href="https://ig.me/m/siorbaty.mozhna?ref=w64128092" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z"/></svg><span data-i="vidShort"></span></a>
+          <a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSfuKFOOnskHbo7PoMlyhkz36Fwa1I7KeMKRGz3pBxEyLxf9wg/viewform?usp=header" target="_blank" rel="noopener"><span data-i="form"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M4 12h15M14 7l5 5-5 5"/></svg></a>
+        </div>
       </div>
     </div>
   </section>
@@ -171,14 +171,14 @@ body{padding-bottom:88px}
 
 <script>
 const T = {
-uk:{title:'Сьорбати Можна · Валентина, майстриня чайної церемонії',
+uk:{vidShort:'Дивитися відео', form:'Заповнити анкету', title:'Сьорбати Можна · Валентина, майстриня чайної церемонії',
  eyebrow:'Чайна церемонія · з нуля',
  h1:'Привіт, я <em>Валентина</em>',
  lead:'12 років проводжу чайні церемонії та навчаю цього інших. Одні приходять до чаю для себе, інші хочуть зробити з нього справу. А тобі що ближче?',
  chooseH:'Обери, <em>що тобі ближче</em>', chooseSub:'Коротка анкета на 3 хвилини. Після неї я напишу тобі особисто.',
- p1h:'Вивчити чай для себе', p1p:'Розібратися в чаї: види, вода, посуд. Провести свою першу церемонію вдома чи з друзями.', p1b:'Хочу вивчити для себе',
- p2h:'Як заробляти з чайної справи', p2p:'Проводити платні церемонії: формат, ціна, перші гості. Орієнтир 1000–1500 € на місяць.', p2b:'Хочу заробляти на чайних церемоніях',
- altP:'Ще думаєш? Почни з безкоштовного відео.', video:'Дивитися безкоштовне відео',
+ p1h:'З чого почати свою чайну стежку', p1p:'Розібратися в чаї: види, вода, посуд. Провести свою першу церемонію вдома чи з друзями.',
+ p2h:'Як заробляти з чайної справи', p2p:'Проводити платні церемонії: формат, ціна, перші гості. Орієнтир 1000–1500 € на місяць.',
+ video:'Дивитися безкоштовне відео',
  photoAlt:'Валентина проводить групову чайну церемонію', photoCap:'Групова церемонія, Польща',
  aboutEyebrow:'Про мене', aboutH:'Валентина, <em>майстриня чаю</em>',
  aboutP:'Провідниця до чайної майстерності, дослідниця та практик. Авторка першого курсу про чайну церемонію українською мовою. Проводжу церемонії в Польщі.',
@@ -187,14 +187,14 @@ uk:{title:'Сьорбати Можна · Валентина, майстриня
  q1n:'Настя', q1:'Цікавилась чайною культурою, але бракувало знань. Після навчання провела першу церемонію на ретриті.',
  q2n:'Ігор', q2:'Має логістичну компанію в Польщі й хотів більше естетики в житті. Тепер проводить чайні церемонії в Іспанії.',
  finalH:'Почни <em>з відео</em>', finalP:'Безкоштовно. Відео прийде тобі в Instagram за хвилину.'},
-en:{title:'Siorbaty Mozhna · Valentyna, tea ceremony master',
+en:{vidShort:'Watch the video', form:'Fill in the form', title:'Siorbaty Mozhna · Valentyna, tea ceremony master',
  eyebrow:'Tea ceremony · from scratch',
  h1:'Hi, I am <em>Valentyna</em>',
  lead:'For 12 years I have hosted tea ceremonies and taught others to do it. Some people come to tea for themselves, others want to make it their work. Which is closer to you?',
  chooseH:'Choose <em>what fits you</em>', chooseSub:'A short form, 3 minutes. After it, I will write to you personally.',
- p1h:'Learn tea for yourself', p1p:'Understand tea: kinds, water, teaware. Host your first ceremony at home or with friends.', p1b:'I want to learn for myself',
- p2h:'How to earn from tea', p2p:'Host paid ceremonies: format, price, first guests. A target of €1,000–1,500 a month.', p2b:'I want to earn with tea ceremonies',
- altP:'Still thinking? Start with the free video.', video:'Watch the free video',
+ p1h:'Where to start your tea path', p1p:'Understand tea: kinds, water, teaware. Host your first ceremony at home or with friends.',
+ p2h:'How to earn from tea', p2p:'Host paid ceremonies: format, price, first guests. A target of €1,000–1,500 a month.',
+ video:'Watch the free video',
  photoAlt:'Valentyna hosts a group tea ceremony', photoCap:'Group ceremony, Poland',
  aboutEyebrow:'About me', aboutH:'Valentyna, <em>tea master</em>',
  aboutP:'A guide to the craft of tea, a researcher and a practitioner. Author of the first tea ceremony course in Ukrainian. I host ceremonies in Poland.',
@@ -203,14 +203,14 @@ en:{title:'Siorbaty Mozhna · Valentyna, tea ceremony master',
  q1n:'Nastia', q1:'She loved tea culture but lacked the knowledge. After the course she hosted her first ceremony at a retreat.',
  q2n:'Ihor', q2:'He runs a logistics company in Poland and wanted more beauty in life. Now he hosts tea ceremonies in Spain.',
  finalH:'Start <em>with the video</em>', finalP:'It is free. The video arrives in your Instagram in a minute.'},
-pl:{title:'Siorbaty Mozhna · Walentyna, mistrzyni ceremonii herbaty',
+pl:{vidShort:'Obejrzyj wideo', form:'Wypełnij ankietę', title:'Siorbaty Mozhna · Walentyna, mistrzyni ceremonii herbaty',
  eyebrow:'Ceremonia herbaty · od zera',
  h1:'Cześć, jestem <em>Walentyna</em>',
  lead:'Od 12 lat prowadzę ceremonie herbaty i uczę tego innych. Jedni przychodzą do herbaty dla siebie, inni chcą zrobić z niej swoją pracę. A co jest bliższe tobie?',
  chooseH:'Wybierz, <em>co ci bliższe</em>', chooseSub:'Krótka ankieta na 3 minuty. Potem napiszę do ciebie osobiście.',
- p1h:'Poznać herbatę dla siebie', p1p:'Zrozumieć herbatę: rodzaje, woda, naczynia. Poprowadzić pierwszą ceremonię w domu lub z przyjaciółmi.', p1b:'Chcę się nauczyć dla siebie',
- p2h:'Jak zarabiać na herbacie', p2p:'Prowadzić płatne ceremonie: format, cena, pierwsi goście. Cel: 1000–1500 € miesięcznie.', p2b:'Chcę zarabiać na ceremoniach herbaty',
- altP:'Jeszcze się zastanawiasz? Zacznij od darmowego wideo.', video:'Obejrzyj darmowe wideo',
+ p1h:'Od czego zacząć herbacianą ścieżkę', p1p:'Zrozumieć herbatę: rodzaje, woda, naczynia. Poprowadzić pierwszą ceremonię w domu lub z przyjaciółmi.',
+ p2h:'Jak zarabiać na herbacie', p2p:'Prowadzić płatne ceremonie: format, cena, pierwsi goście. Cel: 1000–1500 € miesięcznie.',
+ video:'Obejrzyj darmowe wideo',
  photoAlt:'Walentyna prowadzi grupową ceremonię herbaty', photoCap:'Ceremonia grupowa, Polska',
  aboutEyebrow:'O mnie', aboutH:'Walentyna, <em>mistrzyni herbaty</em>',
  aboutP:'Przewodniczka po sztuce herbaty, badaczka i praktyczka. Autorka pierwszego kursu ceremonii herbaty po ukraińsku. Prowadzę ceremonie w Polsce.',
@@ -219,14 +219,14 @@ pl:{title:'Siorbaty Mozhna · Walentyna, mistrzyni ceremonii herbaty',
  q1n:'Nastia', q1:'Interesowała się kulturą herbaty, ale brakowało jej wiedzy. Po kursie poprowadziła pierwszą ceremonię na retreacie.',
  q2n:'Ihor', q2:'Prowadzi firmę logistyczną w Polsce i chciał więcej estetyki w życiu. Teraz prowadzi ceremonie herbaty w Hiszpanii.',
  finalH:'Zacznij <em>od wideo</em>', finalP:'Za darmo. Wideo przyjdzie na twój Instagram w minutę.'},
-ru:{title:'Сьорбати Можна · Валентина, мастер чайной церемонии',
+ru:{vidShort:'Смотреть видео', form:'Заполнить анкету', title:'Сьорбати Можна · Валентина, мастер чайной церемонии',
  eyebrow:'Чайная церемония · с нуля',
  h1:'Привет, я <em>Валентина</em>',
  lead:'12 лет провожу чайные церемонии и учу этому других. Одни приходят к чаю для себя, другие хотят сделать его своим делом. А что ближе тебе?',
  chooseH:'Выбери, <em>что тебе ближе</em>', chooseSub:'Короткая анкета на 3 минуты. После неё я напишу тебе лично.',
- p1h:'Изучить чай для себя', p1p:'Разобраться в чае: виды, вода, посуда. Провести первую церемонию дома или с друзьями.', p1b:'Хочу изучить для себя',
- p2h:'Как зарабатывать на чайном деле', p2p:'Проводить платные церемонии: формат, цена, первые гости. Ориентир 1000–1500 € в месяц.', p2b:'Хочу зарабатывать на чайных церемониях',
- altP:'Ещё думаешь? Начни с бесплатного видео.', video:'Смотреть бесплатное видео',
+ p1h:'С чего начать свой чайный путь', p1p:'Разобраться в чае: виды, вода, посуда. Провести первую церемонию дома или с друзьями.',
+ p2h:'Как зарабатывать на чайном деле', p2p:'Проводить платные церемонии: формат, цена, первые гости. Ориентир 1000–1500 € в месяц.',
+ video:'Смотреть бесплатное видео',
  photoAlt:'Валентина проводит групповую чайную церемонию', photoCap:'Групповая церемония, Польша',
  aboutEyebrow:'Обо мне', aboutH:'Валентина, <em>мастер чая</em>',
  aboutP:'Проводник в чайное мастерство, исследователь и практик. Автор первого курса о чайной церемонии на украинском языке. Провожу церемонии в Польше.',
@@ -235,14 +235,14 @@ ru:{title:'Сьорбати Можна · Валентина, мастер ча�
  q1n:'Настя', q1:'Интересовалась чайной культурой, но не хватало знаний. После обучения провела первую церемонию на ретрите.',
  q2n:'Игорь', q2:'Владеет логистической компанией в Польше и хотел больше эстетики в жизни. Теперь проводит чайные церемонии в Испании.',
  finalH:'Начни <em>с видео</em>', finalP:'Бесплатно. Видео придёт тебе в Instagram за минуту.'},
-es:{title:'Siorbaty Mozhna · Valentyna, maestra de la ceremonia del té',
+es:{vidShort:'Ver el vídeo', form:'Rellenar el formulario', title:'Siorbaty Mozhna · Valentyna, maestra de la ceremonia del té',
  eyebrow:'Ceremonia del té · desde cero',
  h1:'Hola, soy <em>Valentyna</em>',
  lead:'Desde hace 12 años dirijo ceremonias del té y enseño a otros a hacerlo. Unos llegan al té para sí mismos, otros quieren hacer de él su oficio. ¿Qué va más contigo?',
  chooseH:'Elige <em>lo que va contigo</em>', chooseSub:'Un formulario corto, 3 minutos. Después te escribiré en persona.',
- p1h:'Aprender el té para ti', p1p:'Entender el té: tipos, agua, utensilios. Dirigir tu primera ceremonia en casa o con amigos.', p1b:'Quiero aprender para mí',
- p2h:'Cómo ganar con el té', p2p:'Dirigir ceremonias de pago: formato, precio, primeros invitados. Una meta de 1000–1500 € al mes.', p2b:'Quiero ganar con ceremonias del té',
- altP:'¿Aún lo piensas? Empieza con el vídeo gratis.', video:'Ver el vídeo gratis',
+ p1h:'Por dónde empezar tu camino del té', p1p:'Entender el té: tipos, agua, utensilios. Dirigir tu primera ceremonia en casa o con amigos.',
+ p2h:'Cómo ganar con el té', p2p:'Dirigir ceremonias de pago: formato, precio, primeros invitados. Una meta de 1000–1500 € al mes.',
+ video:'Ver el vídeo gratis',
  photoAlt:'Valentyna dirige una ceremonia del té en grupo', photoCap:'Ceremonia en grupo, Polonia',
  aboutEyebrow:'Sobre mí', aboutH:'Valentyna, <em>maestra del té</em>',
  aboutP:'Guía en el arte del té, investigadora y practicante. Autora del primer curso de ceremonia del té en ucraniano. Dirijo ceremonias en Polonia.',
@@ -274,7 +274,7 @@ document.querySelectorAll('.langs button').forEach(b => b.addEventListener('clic
 setLang(pick());
 // Sticky "watch video" bar on phones: show after the hero button scrolls away, hide at the final button
 const dock = document.getElementById('dock');
-const heroBtn = document.querySelector('.alt .btn'), finalBtn = document.querySelector('.final .btn');
+const heroBtn = document.querySelector('.path .btn'), finalBtn = document.querySelector('.final .btn');
 let heroOut = false, finalIn = false;
 const sync = () => dock.classList.toggle('off', !heroOut || finalIn);
 new IntersectionObserver(([e]) => { heroOut = !e.isIntersecting && e.boundingClientRect.top < 0; sync(); }).observe(heroBtn);
